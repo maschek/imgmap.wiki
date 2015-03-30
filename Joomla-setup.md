@@ -66,3 +66,8 @@ Joomla can also work with FCKeditor, please read [Joomla\_FCK\_setup](Joomla_FCK
 ```
   1. go to Joomla admin/Plugin manager/Editor - TinyMCE 2.0/Advanced Parameters, and make sure Imagemap is set to Show.
   1. go to article editor, click on any image, and notice the button highlighted on the toolbar, you are done:)
+
+---
+Eventually will split this article for the different Joomla versions.
+Further help you can find here:
+https://code.google.com/p/imgmap/wiki/Joomla_setup
