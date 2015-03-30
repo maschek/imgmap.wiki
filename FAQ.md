@@ -24,4 +24,4 @@ Press the blue "HTML" button
 
 # How to reload and edit existing maps? #
 
-See: http://code.google.com/p/imgmap/wiki/Loading_and_editing_maps
+See: https://github.com/maschek/imgmap/wiki/Loading-and-editing-maps
