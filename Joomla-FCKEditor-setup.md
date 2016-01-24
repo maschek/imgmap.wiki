@@ -21,3 +21,10 @@ FCKConfig.Plugins.Add( 'imgmap', 'en') ;
 ```
 
 **Finally** Clear your browser cache and launch article editor. You should see the imgmap icon next to the image icon. (Note: in case of the default Office2007 skin you only see a missing icon, this will be fixed in the next release)
+
+User contributed notes:
+```
+Comment by vcayenne, Feb 7, 2012
+
+Note that the location of jtoolbarsetconfig.xml is within the editor folder that's in turn within fckeditor within editors within plugins
+```
