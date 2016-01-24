@@ -1,6 +1,6 @@
 # Which browsers are supported? #
 
-Everything newer than Firefox 1.5, Safari 3, Opera 9 and IE 6, including the versions mentioned.
+All versions of Chrome, Firefox, Safari, Opera 9+ and IE 6+, including the versions mentioned.
 
 # Which WYSIWYG editors are supported? #
 
