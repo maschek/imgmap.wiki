@@ -22,3 +22,18 @@ Notes:
   * you have to call loadImage() BEFORE setMapHTML(), because loadImage() initializes and clears existing maps
   * setMapHTML supports ONLY <map style imagemap. CSS style for example is not supported
   * How you get the image url and the <map code in your javascript variables is up to you. You can write them there with your backend code (PHP for example), or you can load them via AJAX
+
+User contributed notes:
+```
+Comment by ivo.pi4a, Dec 3, 2012
+I suggest to add
+
+myimgmap.addNewArea();
+on the end of the example code in order to continue from adding a new area :)
+
+Comment by fixluja, Feb 14, 2013
+In order to make IE 8 display polygon and circle areas correctly on page load, I had to use window.onload=function(){
+
+... myimgmap.setMapHTML("...");
+});
+```
